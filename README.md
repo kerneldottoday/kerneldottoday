@@ -31,6 +31,10 @@ Most projects keep moving after launch. We stay on for the fixes, the upgrades a
 
 We build our own tools first, then share the ones that hold up.
 
+**[Startite](https://github.com/kerneldottoday/startite)** sets up Claude Code for complete beginners, in one prompt. Pick what you want Claude to do on [startite.pages.dev](https://startite.pages.dev), paste one prompt, and Claude builds your workspace: your folder, a memory that survives, save and resume, a status bar and the tools you picked, each one checked against its maker's docs. Free, no account, on Mac, Windows and Linux.
+
+[![Startite in 20 seconds](https://raw.githubusercontent.com/kerneldottoday/startite/main/docs/demo.gif)](https://startite.pages.dev)
+
 **[hail](https://github.com/kerneldottoday/hail)** lets you talk to your AI agents (Hermes, OpenClaw, Claude Code or any CLI) on your own machine or over SSH. Ask one agent for advice without letting it touch anything, or let your agents message each other with a policy and a log. Use it from a terminal, or plug it in as an MCP tool. Or open `hail tui`: one screen to read every thread, start a new one, search the log and see which agents are up.
 
 ```
