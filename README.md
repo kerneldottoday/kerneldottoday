@@ -35,14 +35,14 @@ We build our own tools first, then share the ones that hold up.
 
 [![Startite in 20 seconds](https://raw.githubusercontent.com/kerneldottoday/startite/main/docs/demo.gif)](https://startite.pages.dev)
 
-**[hail](https://github.com/kerneldottoday/hail)** lets you talk to your AI agents (Hermes, OpenClaw, Claude Code or any CLI) on your own machine or over SSH. Ask one agent for advice without letting it touch anything, or let your agents message each other with a policy and a log. Use it from a terminal, or plug it in as an MCP tool. Or open `hail tui`: one screen to read every thread, start a new one, search the log and see which agents are up.
+**[hail](https://github.com/kerneldottoday/hail)** hands a job to any AI agent (Hermes, OpenClaw, Claude Code, Codex or any CLI), on your own machine or over SSH. The result comes back, or you know why: if an agent says "done" but the file isn't there, hail tells you. Use it from a terminal, as an MCP tool or as a Claude Code plugin. Or open `hail tui`: one screen to read every thread, start a new one, search the log and see which agents are up.
 
 ```
 uv tool install hail-agent
 # with the keyboard screen (hail tui): uv tool install 'hail-agent[tui]'
 ```
 
-[![hail in 45 seconds](https://raw.githubusercontent.com/kerneldottoday/hail/main/docs/demo.gif)](https://github.com/kerneldottoday/hail)
+[![hail in 32 seconds](https://raw.githubusercontent.com/kerneldottoday/hail/main/docs/demo.gif)](https://github.com/kerneldottoday/hail)
 
 **[tiroir](https://github.com/kerneldottoday/tiroir)** is a filing cabinet for your sticky notes, on your own server. One drawer per project, tabs inside each drawer, and behind each tab a free wall of notes you can zoom, pan and drag around. Your AI agents can drop notes in it too: any script that writes a Markdown file in a folder gets its note filed in the right drawer, and when an agent asks a question, your answer is written back for it. No SDK, no token, no database, just one JSON file you own.
 
