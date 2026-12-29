@@ -9,7 +9,7 @@
                                   from concept to runtime
 ```
 
-Kernel is one person near Narbonne, France. I design, build and maintain websites, internal tools, automations, AI agents and realtime 3D. You talk to the person writing the code.
+Kernel is one person. I design, build and maintain websites, internal tools, automations, AI agents and realtime 3D. You talk to the person writing the code.
 
 **[See the work and the prices on kernel.today](https://www.kernel.today)** · **[Book a 15-minute call](https://cal.com/kernel.today/call)**
 
